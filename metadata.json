@@ -1,0 +1,5 @@
+{
+  "name": "Simple Tech News Summarizer",
+  "description": "初心者でも簡単に使える、最新テックニュースを分かりやすく要約して表示するアプリです。",
+  "requestFramePermissions": []
+}
